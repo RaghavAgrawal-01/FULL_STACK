@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solar System Animation</title>
+    <style>
+        body {
+            background: #000;
+            margin: 0;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+            margin: 0 auto;
+            background: radial-gradient(ellipse at center, #222 0%, #000 100%);
+        }
+    </style>
+</head>
+<body>
+    <canvas id="solarSystem"></canvas>
+    <script>
+        const canvas = document.getElementById('solarSystem');
+        const ctx = canvas.getContext('2d');
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+
+        const sun = { x: width/2, y: height/2, r: 40, color: 'yellow' };
+        const planets = [
+            { r: 8, orbit: 70, speed: 0.02, color: '#bbb', angle: 0 },    // Mercury
+            { r: 12, orbit: 110, speed: 0.015, color: '#eec97d', angle: 0 }, // Venus
+            { r: 13, orbit: 150, speed: 0.012, color: '#3fa9f5', angle: 0 }, // Earth
+            { r: 10, orbit: 190, speed: 0.010, color: '#e06666', angle: 0 }, // Mars
+            { r: 22, orbit: 250, speed: 0.007, color: '#f6b26b', angle: 0 }, // Jupiter
+            { r: 18, orbit: 320, speed: 0.005, color: '#ffd966', angle: 0 }, // Saturn
+            { r: 15, orbit: 380, speed: 0.003, color: '#76a5af', angle: 0 }, // Uranus
+            { r: 14, orbit: 430, speed: 0.002, color: '#6fa8dc', angle: 0 }  // Neptune
+        ];
+
+        function draw() {
+            ctx.clearRect(0, 0, width, height);
+
+            // Draw Sun
+            ctx.beginPath();
+            ctx.arc(sun.x, sun.y, sun.r, 0, 2 * Math.PI);
+            ctx.fillStyle = sun.color;
+            ctx.shadowColor = 'yellow';
+            ctx.shadowBlur = 40;
+            ctx.fill();
+            ctx.shadowBlur = 0;
+
+            // Draw orbits and planets
+            planets.forEach(planet => {
+                // Orbit
+                ctx.beginPath();
+                ctx.arc(sun.x, sun.y, planet.orbit, 0, 2 * Math.PI);
+                ctx.strokeStyle = 'rgba(255,255,255,0.1)';
+                ctx.lineWidth = 1;
+                ctx.stroke();
+
+                // Planet position
+                const px = sun.x + planet.orbit * Math.cos(planet.angle);
+                const py = sun.y + planet.orbit * Math.sin(planet.angle);
+
+                // Planet
+                ctx.beginPath();
+                ctx.arc(px, py, planet.r, 0, 2 * Math.PI);
+                ctx.fillStyle = planet.color;
+                ctx.fill();
+
+                // Update angle for animation
+                planet.angle += planet.speed;
+            });
+
+            requestAnimationFrame(draw);
+        }
+
+        draw();
+
+        window.addEventListener('resize', () => {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width;
+            canvas.height = height;
+            sun.x = width/2;
+            sun.y = height/2;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+*{
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	height:100vh;
+	width:100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.container{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(3, 1fr);
+	height: 90%;
+	width: 90%;
+	border: 2px solid red;
+}
+.child{
+	border: 2px solid green;
+}

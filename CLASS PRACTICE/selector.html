@@ -1,0 +1,55 @@
+<!-- pseudo class selectors is the way to style elements based on their state or position in the document tree. -->
+
+<!-- pseudo element selectors are used to style specific parts of an element, such as the first line or first letter. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		table, td{
+			border: 1px solid black;
+		}
+		table{
+			height:400px;
+			width:400px;
+		}
+		tr:nth-child(5n) {
+			background-color: grey;
+		}
+		tr:nth-child(odd) td:nth-child(odd) {
+			background-color: black;
+		}
+
+		tr:nth-child(odd) td:nth-child(even) {
+			background-color: white;
+		}
+		tr:nth-child(even) td:nth-child(odd) {
+			background-color: white;
+		}
+		tr:nth-child(even) td:nth-child(even) {
+			background-color: black;
+		}
+	</style>
+</head>
+<body>
+	<table>
+		<tr> 
+			<td style = "background-color: black;"></td>
+			<td style = "background-color: white;"></td>
+			<td style = "background-color: black;"></td>
+			<td style = "background-color: white;"></td>
+			<td style = "background-color: black;"></td>
+			<td style = "background-color: white;"></td>
+			<td style = "background-color: black;"></td>
+			<td style = "background-color: white;"></td>
+
+			</tr>
+	</table>
+</body>
+</html>
+
+
+

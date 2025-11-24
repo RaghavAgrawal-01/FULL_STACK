@@ -1,0 +1,1 @@
+// what is ecma?-> ECMAScript is a scripting language specification that forms the basis for JavaScript. It standardizes the core features of the language, ensuring consistency across different implementations and environments.

@@ -1,0 +1,73 @@
+<!-- by default position is static -->
+ <!-- <amazon is not responive  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Layout</title>
+</head>
+<!-- <STYLE>
+	.static {
+		border: 2px solid black;
+		padding: 10%;
+		height: 100px;
+	}
+	.static:nth-child(1) {
+		background: rgb(24, 161, 145);
+		margin: 5%;
+		text-align: center;
+	}
+	.static:nth-child(2) {
+		background: lightblue;
+	}
+	.static:nth-child(3) {
+		background: lightgreen;
+	}
+</STYLE> -->
+
+<style>
+	.relative {
+		border: 2px solid black;
+		background: lightblue;
+		padding: 10%;
+		margin-bottom: 5px;
+	}
+	.relative2 {
+		border: 2px solid black;
+		background: lightblue;
+		padding: 10%;
+		margin-bottom: 5px;
+		left: 20px;
+		top: 20px;
+		position: relative;
+		height: 100px;
+	}
+</style>
+<body>
+	<div class="static" style="border: 2px solid black; background: rgb(24, 161, 145); margin:5%; height: 100px; text-align: center;">Hello</div>
+	<div class="static" style="border: 2px solid black; background: lightblue; padding:10% ; height: 100px;">Hello</div>
+	<div class="static" style="border: 2px solid black; background: lightgreen; padding:10%; height: 100px;">Everyone</div>
+	<div class="static" style="border: 2px solid black; background: lightcoral; padding:10%; height: 100px;">learn about Layout</div>
+
+
+	<!-- relative class -->
+	 <div class="relative" style="border: 2px solid black; background: lightblue; padding:10% ; margin-bottom:5px; height: 100px;">Hello</div>
+	 <div class="relative" style="border: 2px solid black; background: rgb(203, 171, 73); padding:10% ; height: 100px;">This side Raghav</div>
+	 <div class="relative" style="border: 2px solid black; background: rgb(195, 168, 230); padding:10% ; height: 100px;">B.Tech</div>
+
+	<!-- relative class 2 -->
+	 <div class="relative2" style="border: 2px solid black; background: lightblue; padding:10% ; margin-bottom:5px; left:20px;top:20px; height: 100px;">Hello</div>
+	 <div class="relative2" style="border: 2px solid black; background: rgb(203, 171, 73); padding:10% ; height: 100px;">This side Raghav</div>
+	 <div class="relative2" style="border: 2px solid black; background: rgb(195, 168, 230); padding:10% ; height: 100px;">B.Tech</div>
+	 <div class="relative2" style="border: 2px solid black; background: rgb(231, 123, 80); padding:10% ; height: 100px;">Developer</div>
+
+	<!-- main parent container and make 3 div  -->
+	<div class="container" style="position: relative; height: 400px; background-color: rgb(135, 191, 233); border: 2px solid black; padding: 20px;">
+		<div class="normal" style="position: absolute; border-top: 20px; right: 20px; margin: auto;">Child 1</div>
+		<div class="general" style="position: absolute; border: 2px solid black; top: 0; left: 100px;">Child 2</div>
+		<div class="general" style="position: absolute; border: 2px solid black; margin-bottom: 0; left: 200px;">Child 3</div>
+	</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!-- we use multiple selectors to apply the same styles to different elements. 
+		For example, we can style both div and p elements with the same background color.
+	</p>
+	<p>
+		We can also use id selectors to target specific elements by their unique id attribute.
+	</p> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Combinator</title>
+	<style>
+		/* descendent combinator */
+		div p {
+		background-color: yellow;
+		}
+
+		/* child combinator */
+		div > p +h1{
+			background-color: lightblue;
+		}
+		/* adjacent sibling combinator */
+		p + div {
+			background-color: lightgreen;
+		}
+		/* general sibling combinator */
+
+		p ~ div {
+			background-color: lightcoral;
+		}
+		/* multiple selectors */
+		div, p {
+			background-color: lightgray;
+			padding: 10px;
+			margin: 5px;
+		}
+		/* subsequent styles will override previous ones if they have the same specificity. */
+		/* id selector */
+		div ~ p {
+			background-color: rgb(105, 209, 190);
+		}
+
+
+		div > p {
+			border: 1px solid black;
+		}
+
+	</style>
+</head>
+<body>
+	<div class="bgc abc" id = "bca">Div tag</div>
+	<p class="bgc">Para tag</p>
+	<div id="bca">Div tag</div>
+	<p class="bgc">Para tag</p>
+	<p class="bgc">Para tag</p>
+	<h1 id="bca"> Heading Tag
+		<div>Div tag
+			<div> Div 2</div>
+		</div>
+		<p>P tag
+			<div>Div tag</div>
+		</p>
+		<div>Div tag</div>
+	</h1>
+	
+</body>
+</html>

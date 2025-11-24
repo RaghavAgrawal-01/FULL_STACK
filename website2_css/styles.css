@@ -1,0 +1,393 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navbar a,
+.dropbtn {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover,
+.dropdown:hover .dropbtn {
+  background-color: #555;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  min-width: 160px;
+  top: 100%;
+  left: 0;
+  border-radius: 4px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.7);
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #555;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.navbar .right {
+  margin-left: auto;
+  font-size: 18px;
+}
+
+/* Hero */
+.hero {
+  background: url('https://www.w3schools.com/w3images/ny.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  color: white;
+  text-align: center;
+  padding-bottom: 60px;
+  text-shadow: 0 0 15px rgba(0,0,0,0.8);
+}
+
+.hero-text h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Sections */
+.content-section {
+  padding: 50px 20px;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.subtitle {
+  font-style: italic;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.description {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* Band members */
+.band-members {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.band-members .member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.band-members img {
+  width: 160px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  margin-bottom: 10px;
+}
+
+.band-members p {
+  font-weight: 600;
+  color: #eee;
+}
+
+/* Tour section */
+.tour-section {
+  background-color: #000;
+  color: white;
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tour-dates {
+  list-style: none;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.tour-dates li {
+  padding: 15px 20px;
+  border-bottom: 1px solid #222;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sold-out {
+  color: white;
+  background-color: #c0392b;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.available {
+  background-color: white;
+  color: black;
+  border-radius: 50%;
+  padding: 6px 14px;
+  font-weight: 700;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  color: black;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-body h3 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+}
+
+.card-body p {
+  flex-grow: 1;
+  color: #444;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.card-body button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.card-body button:hover {
+  background-color: #555;
+}
+
+/* Contact */
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  gap: 30px;
+}
+
+.contact-info {
+  max-width: 300px;
+  text-align: left;
+}
+
+.contact-info p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: #888;
+}
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  margin-bottom: 15px;
+  padding: 12px;
+  width: 300px;
+  max-width: 100%;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contact-form button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #222;
+  color: #ccc;
+}
+
+.map-img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.footer-icons i {
+  padding: 10px;
+  font-size: 24px;
+  color: #aaa;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-icons i:hover {
+  color: white;
+}
+
+footer p a {
+  color: #999;
+  text-decoration: none;
+}
+
+footer p a:hover {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .band-members {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* 
+@media (max-width: 480px) {
+  .navbar a,
+  .dropbtn {
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+
+  .hero-text h2 {
+    font-size: 2.2rem;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+  }
+} */

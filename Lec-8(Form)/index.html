@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color:rgb(111, 199, 193);">
+	<div class="container">
+		<h1>Registration</h1>
+		<form>
+
+			<div>
+				<label for="fullname">Full Name:</label>
+				<input type="text" name="fullname" placeholder="Enter your name">
+			</div>
+			<br>
+			
+			<div>
+				<label for="password">Password:</label>
+				<input type="password" name="password" placeholder="Enter your password">
+			</div>
+			<br>
+
+			<div>
+				<label for="email">Email:</label>
+				<input type="email" name="email" placeholder="Enter your email">
+			</div>
+			<br>
+
+			<div>
+				<label for="age">Age:</label>
+				<input type="text" name="age" placeholder="Enter your age">
+			</div>
+
+			<div>
+				<label for="Bio">Bio:</label>
+				<textarea id="Bio" type="text" placeholder="Tell us about yourself..."></textarea>
+			</div>
+
+			<div>
+				<label for="profile">Profile Picture:</label>
+				<input type="file" id="profile" name="profile">
+			</div>
+
+			<div>
+				<h3>Gender:</h3>
+				<select id="">
+					<option value="male">Male</option>
+					<option value="female">Female</option>
+					<option value="other">Other</option>
+				</select>
+			</div>
+
+			<div>
+				<h3>UserType:</h3>
+				<label for="buyer">Buyer:</label>
+				<input id="buyer" type="radio" name="usertype">
+				<label for="seller">Seller:</label>
+				<input id="seller" type="radio" name="usertype">
+			</div>
+
+			<div>
+				<h3>Music Genera:</h3>
+				<select id="music-genre">
+					<option value="rock">Rock</option>
+					<option value="pop">Pop</option>
+					<option value="jazz">Jazz</option>
+					<option value="classical">Classical</option>
+				</select>
+			</div>
+
+			<div>
+				<h3>Music Genera:</h3>
+				<label for="Hindi">Hindi:</label>
+				<input id="Hindi" type="checkbox" name="music_genre">
+				<label for="English">English:</label>
+				<input id="English" type="checkbox" name="music_genre">
+				<label for="Punjabi">Punjabi:</label>
+				<input id="Punjabi" type="checkbox" name="music_genre">
+			</div>
+			<br>
+
+			<button type="submit">Submit</button>
+			<button type="reset">Reset</button>
+
+
+		</form>
+	</div>
+</body>
+</html>

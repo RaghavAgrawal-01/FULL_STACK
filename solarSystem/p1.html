@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Solar System</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    .solar-system {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    .sun {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80px;
+      height: 80px;
+      background: yellow;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 40px 10px yellow;
+    }
+
+    .orbit {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .planet {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .earth-orbit {
+      width: 200px;
+      height: 200px;
+      animation: rotate 10s linear infinite;
+    }
+
+    .earth {
+      width: 20px;
+      height: 20px;
+      background: blue;
+      transform: translate(100px, 0);
+    }
+
+    .mars-orbit {
+      width: 300px;
+      height: 300px;
+      animation: rotate 15s linear infinite;
+    }
+
+    .mars {
+      width: 15px;
+      height: 15px;
+      background: red;
+      transform: translate(150px, 0);
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg) translate(-50%, -50%); }
+      to { transform: rotate(360deg) translate(-50%, -50%); }
+    }
+  </style>
+</head>
+<body>
+  <div class="solar-system">
+    <div class="sun"></div>
+
+    <div class="orbit earth-orbit">
+      <div class="planet earth"></div>
+    </div>
+
+    <div class="orbit mars-orbit">
+      <div class="planet mars"></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+<!-- Pseudo-class selectors style elements based on their state or position in the document tree. -->
+<!-- Pseudo-element selectors style specific parts of an element, like the first line or first letter. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Table</title>
+    <style>
+        table, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        table {
+            height: 400px;
+            width: 400px;
+        }
+        /* Highlight every 5th row */
+        tr:nth-child(5n) {
+            background-color: grey;
+        }
+        /* Checkerboard pattern */
+        tr:nth-child(odd) td:nth-child(odd),
+        tr:nth-child(even) td:nth-child(even) {
+            background-color: black;
+        }
+        tr:nth-child(odd) td:nth-child(even),
+        tr:nth-child(even) td:nth-child(odd) {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <!-- Generate multiple rows to visualize the pattern -->
+        <!-- You can use JavaScript or server-side code to generate more rows dynamically -->
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+</body>
+</html>
