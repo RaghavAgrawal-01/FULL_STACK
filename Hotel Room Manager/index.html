@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        #roomForm {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr) auto;
+            gap: 10px;
+            align-items: end;
+        }
+        #roomForm input, #roomForm select, #roomForm button {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .room-card {
+            background-color: #fff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .room-card.available {
+            border-left: 5px solid green;
+            background-color: #e6ffe6;
+        }
+        .room-card.booked {
+            border-left: 5px solid red;
+            background-color: #ffe6e6;
+        }
+        .room-details strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .delete-btn {
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        .error-message {
+            color: red;
+            margin-top: 10px;
+            grid-column: 1 / span 6;
+        }
+    </style>
+</head>
+<body>
+    <h1>🏨 Hotel Room Manager</h1>
+
+    <form id="roomForm">
+        <input type="text" id="roomNo" placeholder="Room Number" required>
+        
+        <select id="roomType" required>
+            <option value="" disabled selected>Select Type</option>
+            <option value="Single">Single</option>
+            <option value="Double">Double</option>
+            <option value="Deluxe">Deluxe</option>
+        </select>
+
+        <input type="number" id="price" placeholder="Price per Night" required min="1">
+        
+        <select id="status" required>
+            <option value="Available">Available</option>
+            <option value="Booked">Booked</option>
+        </select>
+
+        <button type="submit" id="addRoomBtn">Add Room</button>
+        <div id="errorMsg" class="error-message"></div>
+    </form>
+
+    <hr>
+
+    <h2>Room List</h2>
+    <div id="roomListContainer">
+        <p>No rooms added yet.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
